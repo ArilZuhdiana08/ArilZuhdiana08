@@ -1,80 +1,45 @@
-<h1 align="center">Hi 👋, I'm Aril Zuhdiana</h1>
-<h3 align="center">Frontend Developer | UI/UX Enthusiast | Creative Designer</h3>
-
 <p align="center">
-  <a href="https://instagram.com/aril_zhdna" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%40aril__zhdna-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
+  <img src="./assets/banner.png" width="100%" alt="Aril Zuhdiana • Web Developer and Full Stack Developer • Universitas Pelita Bangsa">
+</p><p align="center">
+  <a href="#about-me"><img alt="About me" src="https://img.shields.io/badge/01-About_Me-8759A8?style=flat-square&labelColor=30233F"></a>
+  <a href="#tech-stack"><img alt="Tech stack" src="https://img.shields.io/badge/02-Tech_Stack-8759A8?style=flat-square&labelColor=30233F"></a>
+  <a href="#how-i-work"><img alt="How I work" src="https://img.shields.io/badge/03-How_I_Work-8759A8?style=flat-square&labelColor=30233F"></a>
+</p>About Me
+Hi, I’m Aril Zuhdiana, a Web Developer and Full Stack Developer studying at Universitas Pelita Bangsa.
 
----
+I like following a request all the way from a click in the browser to a database transaction and back. When a page feels slow, I want to know where the time goes. Is the UI rendering too often? Is the API doing extra work? Would an index help?
+Tech Stack
+Frontend
 
-## 👨‍💻 About Me
+I build accessible interfaces with React, Next.js and Vue, manage application state and optimize rendering.
+Backend
 
-🎓 SMK Graduate (2023)  
-💼 Experienced in Production Planning & Inventory Control  
-🎨 Strong background in Graphic Design  
-💻 Currently focusing on Frontend Development  
+I work with Node.js (Express and NestJS), Python (Django and FastAPI), Go, Java and PHP. My focus includes business logic, input validation, authentication, authorization, background queues and caching.
+APIs & Integration
+REST · GraphQL · WebSockets · Webhooks · OAuth · JWT · Rate limiting
+Databases
 
-I love building modern, responsive, and user-friendly web applications with clean UI and smooth UX.
+I design schemas, work with ORMs and query builders, and use indexes and transactions to keep queries efficient and updates consistent.
+DevOps & Cloud
 
----
+I use Git for version control, Docker for packaging and GitHub Actions for CI/CD. I also work with Nginx, AWS, Google Cloud, logging and monitoring.
+How I Work
+Area	What I pay attention to
+Web security	Parameterized queries to prevent SQL injection, output encoding against XSS, CSRF protection, CORS configuration, role-based access control (RBAC) and secret management.
+Testing & code quality	Unit tests for business rules, integration tests across services and end-to-end tests for user flows, alongside linting and code review.
+System design fundamentals	Choosing between server-side and client-side rendering (SSR and CSR), defining module boundaries, planning cache invalidation and handling traffic spikes.
+Teamwork	Debugging across the UI, API and database, estimating work and explaining product trade-offs to teammates across disciplines.
+<!--
+Optional section. Replace all placeholders before removing the comment markers.
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-### 💻 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,flutter" />
-</p>
+| [PROJECT_ONE](https://github.com/USERNAME/REPO_ONE) | [PROJECT_TWO](https://github.com/USERNAME/REPO_TWO) |
+| :--- | :--- |
+| Describe the problem and your contribution. | Describe the problem and your contribution. |
+| `Technology` · `Database` | `Technology` · `Database` |
 
-### 🗄️ Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,django,firebase,supabase" />
-</p>
+## Connect
 
-### ⚙️ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-🔹 **To-Do List with AI Reminder**  
-React / Flutter + Firebase  
-
-🔹 **Interactive Portfolio Website**  
-Next.js + Tailwind + Three.js  
-
-🔹 **Mini E-Commerce App**  
-Node.js / Django + Stripe API  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
----
-
-## 🟡 Contribution Game
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ArilZuhdiana08/ArilZuhdiana08/output/pacman-contribution-graph.svg" />
-</p>
-
-## 🌱 Currently Learning
-- Advanced React Patterns
-- UI Animation & Micro Interaction
-- System Design for Web Apps
-
----
-
-## 📫 Let's Connect!
-- Instagram: @aril_zhdna
-- Open for collaboration & freelance projects 🚀
+[LinkedIn](https://www.linkedin.com/in/USERNAME/) · [Email](mailto:YOUR_EMAIL)
+--><p align="center"><a href="#about-me">↑ Back to About Me</a></p>
