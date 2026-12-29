@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Aril Zuhdiana • Web Developer and Full Stack Developer • Universitas Pelita Bangsa">
+  <img src="banner.png" width="100%" alt="Aril Zuhdiana • Web Developer and Full Stack Developer • Universitas Pelita Bangsa">
 </p>
 
 <p align="center">
